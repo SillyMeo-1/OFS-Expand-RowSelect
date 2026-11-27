@@ -98,8 +98,8 @@ extension log (`Extensions -> Show logs`).
    that write - an action that now sits exactly at `player.CurrentTime()` with a multiple-of-ten
    position, while at least two points are selected and the playhead has not moved - reverts it
    (restores the edited action, or removes the created one) and applies the position to the whole
-   selection instead. Segments are re-read from a fresh snapshot before every write, so the curve
-   data is never taken from a stale copy.
+   selection instead. The script is re-read from a fresh snapshot before every write, so the
+   curve data is never taken from a stale copy.
 
 ## Notes
 
